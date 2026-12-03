@@ -11,7 +11,7 @@ brew install --cask copper-browser/copper/copper
 ```
 
 That taps `copper-browser/copper` and installs `/Applications/Copper.app` plus the `copper` CLI on
-your `PATH`. Apple Silicon or Intel (each gets its own build), macOS 14 Sonoma or later. Public — no token, no VPN.
+your `PATH`. Apple Silicon only (Homebrew refuses it on an Intel Mac), macOS 14 Sonoma or later. Public — no token, no VPN.
 
 Builds are signed with Copper's Developer ID and notarized by Apple, so Gatekeeper opens them as
 they are; the cask needs no postflight.
@@ -47,8 +47,7 @@ curl -fsSL https://github.com/copper-browser/Copper/releases/latest/download/cop
 ```
 
 or download [`copper-macos-arm64.zip`](https://github.com/copper-browser/Copper/releases/latest/download/copper-macos-arm64.zip)
-(Apple Silicon) or [`copper-macos-x86_64.zip`](https://github.com/copper-browser/Copper/releases/latest/download/copper-macos-x86_64.zip) (Intel),
-and move `Copper.app` to `/Applications`.
+(Apple Silicon), and move `Copper.app` to `/Applications`.
 
 ## How the cask stays current
 
@@ -62,8 +61,7 @@ re-rendered `Casks/copper.rb` to `main` through GitHub's contents API as `exowat
 It never moves the cask to an older version. By hand: `release/bump-tap.sh [<version>]` in a
 Copper checkout, or a manual Roadrunner run of [`.woodpecker/bump.yaml`](.woodpecker/bump.yaml)
 here (`ci/bump.sh`, the latest release). The cask pins the
-versioned asset (`releases/download/v<version>/copper-<version>-macos-<arch>.zip`, `arm64` or
-`x86_64` through the cask's `arch` stanza), never
+versioned asset (`releases/download/v<version>/copper-<version>-macos-arm64.zip`), never
 `latest`, so its sha256 always matches.
 
 | Path | What it is |

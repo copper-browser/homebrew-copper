@@ -2,13 +2,10 @@
 # Built from copper-browser/Copper@27b95a9715ebdeb22ae4e438a3bfd204cdcbf19c (release v1.0.20261203.130).
 
 cask "copper" do
-  arch arm: "arm64", intel: "x86_64"
-
   version "1.0.20261203.130"
-  sha256 arm:   "4d8e42e30acbd8b6f0187829692659d1a782c484fed4101a2d685b725590cc6e",
-         intel: "00c014b07aded66a80fceca7f34b01e2bcf18ef9e93b65be344593a09f81ba3d"
+  sha256 "4d8e42e30acbd8b6f0187829692659d1a782c484fed4101a2d685b725590cc6e"
 
-  url "https://github.com/copper-browser/Copper/releases/download/v#{version}/copper-#{version}-macos-#{arch}.zip"
+  url "https://github.com/copper-browser/Copper/releases/download/v#{version}/copper-#{version}-macos-arm64.zip"
   name "Copper"
   desc "Small, fast WebKit browser with a built-in MCP server for agents"
   homepage "https://github.com/copper-browser/Copper"
@@ -27,6 +24,7 @@ cask "copper" do
   end
 
   depends_on macos: :sonoma
+  depends_on arch: :arm64
 
   app "Copper.app"
 
