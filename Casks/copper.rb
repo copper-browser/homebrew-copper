@@ -1,9 +1,9 @@
 # Rendered by scripts/render-cask.mjs in copper-browser/homebrew-copper — do not hand-edit
-# Built from copper-browser/Copper@fc0d86155479a2d5c5f38f93c50c5c4c0c2a108d (release v1.0.20261203.131).
+# Built from copper-browser/Copper@5166ae1a26729175b1c28340ee5536b967e858b1 (release v1.0.20261204.132).
 
 cask "copper" do
-  version "1.0.20261203.131"
-  sha256 "891a031388a7db7a0c700615346441f8394e95ae07dc6e95b957bbb69fe670e6"
+  version "1.0.20261204.132"
+  sha256 "b9b652dce376eb44455e01f6775cd84aa9a8d300f3798c6d45067875bc6f9bf9"
 
   url "https://github.com/copper-browser/Copper/releases/download/v#{version}/copper-#{version}-macos-arm64.zip"
   name "Copper"
